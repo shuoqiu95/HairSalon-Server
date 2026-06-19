@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  hairsalon:
+    build: .
+    container_name: hairsalon-server
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - JWT_SECRET=naisi_hairsalon_jwt_secret_2026
+    volumes:
+      - ./data:/app/data
+      - ./public/images:/app/public/images
+    restart: always

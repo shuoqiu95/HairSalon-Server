@@ -1,0 +1,12 @@
+node_modules/
+admin/node_modules/
+admin/.vite/
+.env
+.env.production
+*.log
+.DS_Store
+public/images/*
+!public/images/.gitkeep
+data/hairsalon.json
+deploy_*.py
+__pycache__/
